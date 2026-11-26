@@ -28,9 +28,9 @@ use {
     tokio::process::Command,
     wheel::{
         fs,
-        traits::{
+        io::Annotate as _,
+        process::{
             AsyncCommandOutputExt as _,
-            IoResultExt as _,
             SyncCommandOutputExt as _,
         },
     },
@@ -305,11 +305,12 @@ pub enum CloneError {
     #[error(transparent)] EnvJoinPaths(#[from] env::JoinPathsError),
     #[error(transparent)] Git(#[from] gix::Error),
     #[error(transparent)] GitMessage(#[from] gix::error::Exn<gix::error::Message>),
+    #[error(transparent)] Io(#[from] wheel::io::Error),
     #[error(transparent)] ParseInt(#[from] std::num::ParseIntError),
+    #[error(transparent)] Process(#[from] wheel::process::Error),
     #[error(transparent)] Semver(#[from] semver::Error),
     #[error(transparent)] Toml(#[from] toml::de::Error),
     #[error(transparent)] Utf8(#[from] std::str::Utf8Error),
-    #[error(transparent)] Wheel(#[from] wheel::Error),
     #[error("{source} (Cargo manifest path: {})", .cargo_manifest_path.display())]
     CargoMetadata {
         source: cargo_metadata::Error,
@@ -664,7 +665,7 @@ impl fmt::Display for Version {
 #[derive(Debug, thiserror::Error)]
 pub enum PyJsonErrorKind {
     #[error(transparent)] Json(#[from] serde_json::Error),
-    #[error(transparent)] Wheel(#[from] wheel::Error),
+    #[error(transparent)] Process(#[from] wheel::process::Error),
 }
 
 #[derive(Debug, thiserror::Error)]
