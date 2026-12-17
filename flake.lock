@@ -5,11 +5,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1795503830,
-        "narHash": "sha256-zJTjQ7IgoavLcUjugPQ6FYFGBvLqR7Gr6yMNU2gKEbk=",
+        "lastModified": 1797416221,
+        "narHash": "sha256-ejXBq4PRSNxpGp5F/S/pH2Zmkx5qCMVw2JOZEcJ2Srk=",
         "owner": "fenhl",
         "repo": "flake",
-        "rev": "f255bcef85a194aa2060fe131cbd63e48cbc24b3",
+        "rev": "6dae3850f316ca0b63ff71a06ee3c794e3169686",
         "type": "github"
       },
       "original": {
@@ -20,12 +20,12 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795370043,
-        "narHash": "sha256-s/0jq8usZtLVOolYBwmyUmd3JsfAu7w3FU+a0dgMqSY=",
-        "rev": "0dc498bfe49baeb18b0f9891e800b53bb2603193",
-        "revCount": 1019370,
+        "lastModified": 1797243615,
+        "narHash": "sha256-cYyke1a3amlesLdu33moyhg7741pkxk5mSHfta6kYyo=",
+        "rev": "58ac2f0e900fb9d4929b18f4e4c5864aeabeb978",
+        "revCount": 1132091,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/NixOS/nixpkgs/0.2605.1019370%2Brev-0dc498bfe49baeb18b0f9891e800b53bb2603193/01a2097a-f07f-7c91-8ec8-7c71ed8ae403/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/NixOS/nixpkgs/0.2611.1132091%2Brev-58ac2f0e900fb9d4929b18f4e4c5864aeabeb978/01a27ac8-04eb-7981-94b1-39200e488e23/source.tar.gz"
       },
       "original": {
         "type": "tarball",

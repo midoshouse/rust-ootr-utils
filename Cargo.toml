@@ -2,7 +2,7 @@
 name = "ootr-utils"
 version = "0.6.4"
 edition = "2024"
-rust-version = "1.95" # nixpkgs stable
+rust-version = "1.99" # nixpkgs stable
 
 [lints.rust]
 rust_2018_idioms = "deny"
@@ -24,7 +24,7 @@ dir-lock = "0.5"
 directories = "6"
 enum-iterator = "2"
 gix = "0.91"
-itertools = "0.15"
+itertools = "0.16"
 lazy-regex = "3"
 nonempty-collections = { version = "1", features = ["serde"] }
 semver = "1"
